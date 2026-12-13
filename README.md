@@ -3,7 +3,7 @@
   <h1>MindSpace</h1>
   <p><em>Supporting student mental health across higher education institutions in India</em></p>
   
-  [![SIH Project](https://img.shields.io/badge/Smart_India_Hackathon-Project-blue.svg)](https://www.sih.gov.in/)
+  
   [![Student Mental Health](https://img.shields.io/badge/Focus-Student_Mental_Health-green.svg)](https://mindspace.edu)
   [![Status](https://img.shields.io/badge/Status-In_Development-yellow.svg)](https://github.com/yourusername/mindspace)
   [![License](https://img.shields.io/badge/License-MIT-red.svg)](LICENSE)
@@ -14,7 +14,7 @@
 
 ## Digital Mental Health Support Platform for Students
 
-[MindSpace](https://mind-space-beryl.vercel.app/) is a comprehensive mental health platform specifically designed for students in higher education institutions across India. Our mission is to provide accessible, confidential, and personalized mental health support through innovative technology solutions.
+MindSpace is a comprehensive mental health platform specifically designed for students in higher education institutions across India. Our mission is to provide accessible, confidential, and personalized mental health support through innovative technology solutions.
 
 ---
 
@@ -167,7 +167,7 @@ MindSpace/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Saurabhtbj1201/MindSpace/.git
+git clone https://github.com/yash464007/MindSpace.git
 cd mindspace
 ```
 
@@ -270,8 +270,6 @@ python -m pytest tests/
 ---
 
 ## ⚙️ Continuous Integration
-
-[![Backend CI](https://github.com/Saurabhtbj1201/MindSpace/actions/workflows/backend-ci.yml/badge.svg)](https://github.com/Saurabhtbj1201/MindSpace/actions/workflows/backend-ci.yml)
 
 The project uses **GitHub Actions** for automated CI on every push and pull request targeting `main`.
 
@@ -390,7 +388,7 @@ We welcome contributions from the community! Please read our [Contributing Guide
 ## 📞 Support & Contact
 
 ### For Users
-- **Email Support**: mindspace.v1.1@gmail.com
+- **Email Support**: mindspace.exp@gmail.com
 
 ### For Developers
 - **Developer Support**: yashbadgujar464@gmail.com
@@ -404,14 +402,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ``
 
 ## 🏆 Acknowledgments
-
-### Team: MindSpace Warriors
-- **Project Lead & Project Manager**: Yash Badgujar 
-- **Frontend & Backend Developer**: Saurabh Kumar --- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saurabhtbj1201/)
-- **AI/ML Specialist & Database**: Sanjay Bhatti --- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanjay-bhatti/)
-- **Research & Documentation**: Sneha Sharma --- *(LinkedIn to be added)*
-- **UI/UX Designer**: Radha --- *(LinkedIn to be added)*
-- **IoT Devices Specialist**: Rahul Dudi --- *(LinkedIn to be added)*
 
 ### Special Thanks
 - **Smart India Hackathon 2024** for providing the platform
@@ -448,11 +438,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 *Made with ❤️ for student mental health and wellbeing*
 
-**[MindSpace](https://mind-space-beryl.vercel.app/) - Where Technology Meets Compassion**
+**MindSpace - Where Technology Meets Compassion**
 
 ---
-
-**Version**: 1.0.0  
-**Last Updated**: January 2025  
-**Status**: Active Development  
-**Maintained by**: [MindSpace Warriors Team](https://mind-space-beryl.vercel.app/team.html)
